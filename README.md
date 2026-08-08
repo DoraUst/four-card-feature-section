@@ -1,4 +1,4 @@
-Newbie challenge : "Four card feature section master" project with CSS3 & HTML5, from Frontend Mentor https://www.frontendmentor.io/home. ♡
+Newbie challenge : "Four card feature section master" project with CSS3 & HTML5, from [Frontend Mentor](https://www.frontendmentor.io/home). ♡
 
 You can see the project [Here](https://doraust.github.io/four-card-feature-section/).
 
